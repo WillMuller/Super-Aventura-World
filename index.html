@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Jogo de plataforma com 6 fases em 3 mundos: corra, pule, colete moedas e power-ups e derrote o chefe final, o Rei Espinho." />
     <link rel="icon" href="data:," />
     <title>Super Aventura World</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -157,12 +158,13 @@
         .hints { font-size: 12.5px; gap: 6px 12px; }
         .game-col { width: 100%; }
       }
-    </style>
+      button:focus-visible{outline:3px solid #ffd11a;outline-offset:2px;}
+</style>
   </head>
   <body>
     <div class="game-col">
       <div class="stage-wrap" id="stageWrap">
-        <canvas id="game" width="960" height="540"></canvas>
+        <canvas id="game" width="960" height="540" role="img" aria-label="Tela do jogo Super Aventura World"></canvas>
         <div class="corner-btns">
           <button id="btnPause" type="button" aria-label="Pausar ou continuar">⏸</button>
           <button id="btnMute" type="button" aria-label="Ligar ou desligar o som">🔊</button>
